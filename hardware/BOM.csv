@@ -1,0 +1,19 @@
+#,Item,Qty,As built (SAR),Recommended instead / note
+1,"ATmega16A microcontroller (DIP-40, 8 MHz capable)",1,14.30,Same part. Check that it is the 16A (not 16)
+2,Breadboard,1,4.80,
+3,Micro servo (SG90 type),1,5.70,
+4,HC-SR04 ultrasonic sensor,1,5.70,
+5,"4-wheel acrylic chassis kit (4 DC gear motors, wheels, rubber tires)",1,32.20,
+6,L298N motor driver module,1,8.60,Keep the 5 V enable jumper and the ENA/ENB jumpers
+7,ULN2003 driver board + 28BYJ-48 5 V stepper,1,10.70,
+8,"LDR module with 3 pins (DO, GND, VCC), LM393 and a blue trimmer",2,9.30,Buy this exact type. A 4-pin module with AO needs re-calibration
+9,"Wooden mast and platform (made by a carpenter, see drawings)",1,25.00,
+10,"Solar panel 6 V, 80 mA",2,14.30,"Recommended, not tested by us: 6 V 500 mA panels (commonly about 145 x 145 mm each, so the wooden platform and mast must be redesigned and the stepper torque checked)"
+11,TP5100 charger module,1,3.50,"Modify: solder the SET pad (2 cells), remove ONE R100 resistor"
+12,3S 20 A BMS protection board,1,8.50,"Recommended, not tested by us: a 2S 20 A balanced BMS board for 8.4 V (sellers list them as HX-2S-D20 type or similar)"
+13,Battery holder for 2 x 18650,1,2.10,
+14,"18650 Li-ion cell, 2000 mAh",2,6.40,Buy matching cells from a reliable seller
+15,Resistors 10 kOhm and 4.7 kOhm,1 pack,0.72,
+16,Jumper wires,1 set,17.70,
+17,Main rocker switch,1,1.20,
+18,Cable ties (nylon),several,,Used to fix the wooden mast to the chassis and to gather wires
